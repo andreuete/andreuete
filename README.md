@@ -1,18 +1,18 @@
 ## Tecnologías que he usado 
 
-### Backend
+__Backend__
 - Express/Node
 - Odoo
 
-### Bases de datos
+__Bases de datos__
 - MySQL
 - MongoDB/NoSQL
 
-### Frontend
+___Frontend__
 - Flutter
 - React
 
-## Arquitectura
+__Arquitectura__
 - OOP
 - MVC
 
