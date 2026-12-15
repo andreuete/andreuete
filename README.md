@@ -1,16 +1,35 @@
-## Hi there 👋
+## Tecnologías que he usado 
 
-<!--
-**andreuete/andreuete** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend
+- Express/Node
+- Odoo
 
-Here are some ideas to get you started:
+### Bases de datos
+- MySQL
+- MongoDB/NoSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Frontend
+- Flutter
+- React
+
+## Arquitectura
+- OOP
+- MVC
+
+## Lenguajes de programación
+- Java
+- Python
+- Dart
+- Javascript
+- PHP
+- HTML/CSS
+- XML/JSON
+
+## Otros
+- Agentes IA
+- VS Code
+- Docker
+- Github
+- Figma
+- Postman
+- Bash
