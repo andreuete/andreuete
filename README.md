@@ -8,7 +8,7 @@ __Bases de datos__
 - MySQL
 - MongoDB/NoSQL
 
-___Frontend__
+__Frontend__
 - Flutter
 - React
 
